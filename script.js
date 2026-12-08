@@ -1,6 +1,6 @@
 // Edite somente este objeto para trocar links, fotos e logo.
 const CONFIG = {
-  URL_AULA_GRATUITA: "",
+  URL_AULA_GRATUITA: "https://aula-aovivo.gabriellaparra.org/",
   URL_DIAGNOSTICO: "",
   URL_CURSO: "https://voz-lider.gabriellaparra.org/",
   URL_MENTORIA: "https://form.respondi.app/EyBeP6Uz",
